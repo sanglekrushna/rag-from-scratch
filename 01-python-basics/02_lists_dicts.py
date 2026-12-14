@@ -86,6 +86,6 @@ chunk_size= 20
 
 doc_chunks=[]
 for i in range(0, len(document), chunk_size):
-    doc_chunks.append(document[i:i + chunk_size])
+    doc_chunks.append(document[i:i + chunk_size])# String slicing — i se i+20 tak ka piece uthata hai
 
 print(doc_chunks)
