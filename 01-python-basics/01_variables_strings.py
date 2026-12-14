@@ -1,4 +1,4 @@
-# Day 01: Variables, Data Types aur Strings
+# Variables, Data Types and Strings
 
 name = "RAG"          # string
 age = 20              # int (poora number)
