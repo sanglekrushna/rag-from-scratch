@@ -15,6 +15,8 @@ print(text.upper())       # uppercase
 print(text.lower())       # lowercase
 print(text[0:3])          # slicing -> RAG
 print(text.split(" "))    # ['RAG', 'is', 'a', 'powerful', 'Technique']
+print(text[:-1])          # last character remove karega
+print(text[::-1])         # reverse the whole string 
 
 # f-string: variable ko string ke andar daalna
 language = "python"
