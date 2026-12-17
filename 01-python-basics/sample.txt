@@ -1,0 +1,5 @@
+RAG stands for Retrieval Augmented Generation.
+It helps LLMs answer questions using external knowledge.
+Instead of relying only on training data, RAG searches a document.
+This reduces hallucination significantly.
+The pipeline is: chunk, search, build prompt, call LLM.   

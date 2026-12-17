@@ -1,0 +1,3 @@
+Learning RAG
+First Learn Python
+Foundations are important
