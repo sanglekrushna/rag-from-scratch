@@ -1,0 +1,17 @@
+[
+  {
+    "source": "llm.txt",
+    "chunk_id": 0,
+    "text": "\"LLMs can hallucinate\" "
+  },
+  {
+    "source": "python.txt",
+    "chunk_id": 0,
+    "text": "\"Python is great for automation\""
+  },
+  {
+    "source": "rags.txt",
+    "chunk_id": 0,
+    "text": "\"RAG is Retrieval Augmented Generation\""
+  }
+]
