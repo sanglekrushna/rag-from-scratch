@@ -1,28 +1,28 @@
 #Open 
-# with open("sample.txt","r",encoding="utf-8") as f:
-#     content=f.read()
+with open("sample.txt","r",encoding="utf-8") as f:
+    content=f.read()
 
-# print(content)
+print(content)
 
-# #Ways to Read a File
-# with open("sample.txt", "r", encoding="utf-8") as f:
-#     text = f.read()          #whole file in one string
+#Ways to Read a File
+with open("sample.txt", "r", encoding="utf-8") as f:
+    text = f.read()          #whole file in one string
 
-# with open("sample.txt","r",encoding="utf-8") as f:
-#     lines=f.readlines()      #clean output(lines ki list)
+with open("sample.txt","r",encoding="utf-8") as f:
+    lines=f.readlines()      #clean output(lines ki list)
 
-# with open("sample.txt","r",encoding="utf-8") as f:
-#     for line in f:           #one by one line(best for big files)
-#         print(line.strip())  #strip() removes \n
+with open("sample.txt","r",encoding="utf-8") as f:
+    for line in f:           #one by one line(best for big files)
+        print(line.strip())  #strip() removes \n
 
 # #Ways to Write in a File
 
-# with open("output.txt","w",encoding="utf-8") as f:
-#     f.write("Learning RAG\n")
-#     f.write("First Learn Python\n")
+with open("output.txt","w",encoding="utf-8") as f:
+    f.write("Learning RAG\n")
+    f.write("First Learn Python\n")
 
-# with open("output.txt","a",encoding="utf-8") as f:
-#     f.write("Foundations are important\n")
+with open("output.txt","a",encoding="utf-8") as f:
+    f.write("Foundations are important\n")
 
 #File Path
 
