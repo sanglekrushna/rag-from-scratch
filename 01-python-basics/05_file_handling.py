@@ -96,4 +96,4 @@ with open("chunks.json", "w", encoding="utf-8") as f:
     json.dump(chunks, f, indent=2, ensure_ascii=False)
 
 # It will create a chunks.json using the txt files that are 
-# present inside docs folder
+# present inside docs folder 
